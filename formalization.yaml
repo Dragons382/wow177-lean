@@ -21,11 +21,11 @@ sources:
     id: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html"
     type: "web"
     location: "Conjecture 177"
-    relationship: "independently-proves"
+    relationship: "background"
   - title: "Project Euclid formal proof of Conjecture 177"
     id: "https://github.com/google-deepmind/formal-conjectures/pull/11064"
     type: "original-proof"
-    relationship: "adapts"
+    relationship: "other"
 
 classification:
   arxiv: ["math.CO"]
@@ -61,7 +61,7 @@ review:
   status: "self-assessed"
   notes: >
     The standalone solution compiled successfully
-    under Lean 4.34.1 using only the three standard
+    under Lean 4.36.0 using only the three standard
     axioms. Independent Palomar verification and
     mathematical peer review are pending.
 
