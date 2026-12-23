@@ -24,8 +24,23 @@ sources:
     relationship: "background"
   - title: "Project Euclid formal proof of Conjecture 177"
     id: "https://github.com/google-deepmind/formal-conjectures/pull/11064"
-    type: "original-proof"
-    relationship: "other"
+    type: "web"
+    relationship: "adapts"
+    note: >
+      The original AI-assisted proof by Humza Anwar
+      was documented in Formal Conjectures PR #11064.
+      This repository adapts that same proof for
+      standalone Palomar verification.
+
+related_formalizations:
+  - id: "https://github.com/Dragons382/formal-conjectures/blob/ce6b92788e6e625662312c2296e2a46967a3b0cd/FormalConjectures/WrittenOnTheWallII/GraphConjecture177.lean"
+    relationship: "adapts"
+    note: >
+      Pinned original Lean development by Humza Anwar,
+      submitted in Formal Conjectures PR #11064.
+      The standalone adaptation preserves the original
+      theorem and proof while removing repository-specific
+      infrastructure for Palomar verification.
 
 classification:
   arxiv: ["math.CO"]
@@ -62,8 +77,10 @@ review:
   notes: >
     The standalone solution compiled successfully
     under Lean 4.36.0 using only the three standard
-    axioms. Independent Palomar verification and
-    mathematical peer review are pending.
+    axioms. Palomar mechanical verification and Challenge
+    renderability passed on December 23, 2026,
+    for the previous metadata revision.
+    Mathematical peer review remains pending.
 
 acknowledgements: >
   The Formal Conjectures Authors, mathlib contributors,
