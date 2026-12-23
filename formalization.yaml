@@ -1,0 +1,70 @@
+version: "v0.4"
+
+project:
+  name: "Written on the Wall II - Conjecture 177"
+  description: >
+    A Lean 4 proof of Conjecture 177 from Written on
+    the Wall II. For every finite simple connected
+    graph G with at least two vertices, the maximum
+    number of leaves in a spanning tree plus the
+    order of a largest induced bipartite subgraph
+    is at least twice the independence number plus
+    the second-smallest vertex degree.
+  authors:
+    - "Humza Anwar"
+  responsible_maintainers:
+    - "Humza Anwar"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Written on the Wall II"
+    id: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html"
+    type: "web"
+    location: "Conjecture 177"
+    relationship: "independently-proves"
+  - title: "Project Euclid formal proof of Conjecture 177"
+    id: "https://github.com/google-deepmind/formal-conjectures/pull/11064"
+    type: "original-proof"
+    relationship: "adapts"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C35", "05C05"]
+
+status:
+  scope: "Full original conjecture for finite connected graphs with at least two vertices."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "WrittenOnTheWallII.GraphConjecture177.conjecture177"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "Project Euclid"
+      tool_setup: "AI-assisted mathematical discovery and Lean 4 verification."
+  notes: "AI-assisted proof construction with local Lean compilation and axiom auditing."
+
+fidelity:
+  divergences: >
+    The original Formal Conjectures theorem statement
+    and graph invariant definitions are preserved.
+    Repository-specific infrastructure is removed
+    for standalone verification.
+
+review:
+  status: "self-assessed"
+  notes: >
+    The standalone solution compiled successfully
+    under Lean 4.34.1 using only the three standard
+    axioms. Independent Palomar verification and
+    mathematical peer review are pending.
+
+acknowledgements: >
+  The Formal Conjectures Authors, mathlib contributors,
+  and the authors and contributors of Written on the Wall II.
